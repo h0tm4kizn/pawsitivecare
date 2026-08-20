@@ -1,0 +1,53 @@
+import { Mail } from "lucide-react";
+import { footerData } from "../data/site.js";
+
+export default function Footer() {
+  return (
+    <footer className="w-full bg-brand-primary text-white">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 md:px-12 lg:px-14 py-12">
+        <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 border-b border-white/20 pb-8">
+          
+          {/* Brand - Left aligned */}
+          <div className="space-y-3 text-left max-w-md">
+            <a href="#home" className="inline-block" aria-label="PawsitiveCare home">
+              <img
+                src="/assets/images/pawsitiveCare-logo.webp"
+                alt="PawsitiveCare Logo"
+                className="h-11 sm:h-12 w-auto object-contain brightness-0 invert mx-0"
+              />
+            </a>
+            <p className="text-xs sm:text-sm opacity-90 leading-relaxed">
+              Species-Adaptive Pet Management Platform connecting pet records, operational services, and biometric verification.
+            </p>
+          </div>
+
+          {/* Official Contact Email - Right aligned on desktop */}
+          <div className="text-left md:text-right space-y-2">
+            <h3 className="text-xs font-black uppercase tracking-widest text-orange-200">
+              Official Contact
+            </h3>
+            <a
+              href={`mailto:${footerData.contactEmail}`}
+              className="inline-flex items-center gap-2 text-xs sm:text-base font-bold text-white transition-opacity hover:opacity-80"
+            >
+              <Mail className="h-4 w-4" />
+              <span>{footerData.contactEmail}</span>
+            </a>
+          </div>
+
+        </div>
+
+        {/* Bottom Bar */}
+        <div className="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs opacity-80 text-left">
+          <p>{footerData.copyright}</p>
+          <div className="flex items-center gap-6">
+            <a href="#home" className="hover:underline">Back to top</a>
+            <a href="#biometrics" className="hover:underline font-semibold">Biometrics Core</a>
+            <a href="#team" className="hover:underline font-semibold">Project Team</a>
+          </div>
+        </div>
+
+      </div>
+    </footer>
+  );
+}

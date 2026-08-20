@@ -3,39 +3,73 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/png" href="/assets/images/logo.png" />
+    <meta name="theme-color" content="#ff8b2d" />
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/logo.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/logo.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/logo.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- Canonical -->
     <link rel="canonical" href="https://thepawsitivecare.vercel.app/" />
+
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
 
-    <!-- Primary SEO Meta Tags -->
-    <title>PawsitiveCare | Species-Adaptive Pet Management &amp; Biometric Identity Platform</title>
-    <meta name="description" content="PawsitiveCare is a web-based pet management platform featuring species-adaptive biometric identity verification (dog nose print &amp; cat facial recognition), appointment scheduling, and offline sync for pet care facilities." />
-    <meta name="keywords" content="PawsitiveCare, pet management system, pet biometric identification, dog nose print recognition, cat facial recognition, pet care software, pet grooming management, pet hotel software, pet daycare management, offline pet database" />
+    <!-- Primary SEO — title max 60 chars, description max 160 chars -->
+    <title>PawsitiveCare | Pet Management &amp; Biometric Platform</title>
+    <meta name="description" content="PawsitiveCare manages pet records, appointments, and services with dog nose print and cat facial recognition for pet care facilities." />
+    <meta name="keywords" content="PawsitiveCare, pet management system, dog nose print recognition, cat facial recognition, pet care software, grooming, pet hotel, daycare" />
     <meta name="author" content="PawsitiveCare Team" />
     <meta name="robots" content="index, follow" />
 
-    <!-- Open Graph (OGP) — https://ogp.me — og:image MUST be an absolute URL -->
+    <!-- Open Graph (OGP) — https://ogp.me -->
     <meta property="og:type"             content="website" />
     <meta property="og:url"              content="https://thepawsitivecare.vercel.app/" />
     <meta property="og:locale"           content="en_US" />
     <meta property="og:site_name"        content="PawsitiveCare" />
-    <meta property="og:title"            content="PawsitiveCare — Species-Adaptive Pet Management &amp; Biometric Verification" />
-    <meta property="og:description"      content="Centralized pet record management, digital scheduling, and species-adaptive biometric identification for dogs and cats with offline continuity." />
+    <meta property="og:title"            content="PawsitiveCare — Pet Management &amp; Biometric Verification" />
+    <meta property="og:description"      content="Centralized pet records, scheduling, and species-adaptive biometric identification for dogs and cats with offline continuity." />
     <meta property="og:image"            content="https://thepawsitivecare.vercel.app/assets/images/new-pawsitivecare.webp" />
     <meta property="og:image:secure_url" content="https://thepawsitivecare.vercel.app/assets/images/new-pawsitivecare.webp" />
     <meta property="og:image:type"       content="image/webp" />
     <meta property="og:image:width"      content="1200" />
     <meta property="og:image:height"     content="630" />
-    <meta property="og:image:alt"        content="PawsitiveCare — Pet Management &amp; Species-Adaptive Biometric Verification Platform" />
+    <meta property="og:image:alt"        content="PawsitiveCare — Pet Management &amp; Biometric Verification Platform" />
 
     <!-- Twitter Card — https://developer.twitter.com/en/docs/twitter-for-websites/cards -->
     <meta name="twitter:card"        content="summary_large_image" />
-    <meta name="twitter:title"       content="PawsitiveCare — Species-Adaptive Pet Management &amp; Biometric Verification" />
-    <meta name="twitter:description" content="Centralized pet record management, digital scheduling, and species-adaptive biometric identification for dogs and cats with offline continuity." />
+    <meta name="twitter:title"       content="PawsitiveCare — Pet Management &amp; Biometric Verification" />
+    <meta name="twitter:description" content="Centralized pet records, scheduling, and species-adaptive biometric identification for dogs and cats with offline continuity." />
     <meta name="twitter:image"       content="https://thepawsitivecare.vercel.app/assets/images/new-pawsitivecare.webp" />
-    <meta name="twitter:image:alt"   content="PawsitiveCare — Pet Management &amp; Species-Adaptive Biometric Verification Platform" />
+    <meta name="twitter:image:alt"   content="PawsitiveCare — Pet Management &amp; Biometric Verification Platform" />
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "PawsitiveCare",
+      "url": "https://thepawsitivecare.vercel.app/",
+      "description": "A web-based pet management platform with species-adaptive biometric identity verification (dog nose print and cat facial recognition), appointment scheduling, grooming, hotel, and daycare record management with offline sync.",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "PHP"
+      },
+      "creator": {
+        "@type": "Organization",
+        "name": "PawsitiveCare Team",
+        "email": "askpawsitivecare@gmail.com"
+      },
+      "image": "https://thepawsitivecare.vercel.app/assets/images/new-pawsitivecare.webp"
+    }
+    </script>
   </head>
   <body>
     <div id="root"></div>

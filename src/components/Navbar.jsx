@@ -11,7 +11,7 @@ export default function Navbar() {
           <img
             src="/assets/images/pawsitiveCare-logo.webp"
             alt="PawsitiveCare Logo"
-            className="h-10 sm:h-11 w-auto object-contain"
+            className="h-12 sm:h-14 w-auto object-contain"
           />
         </a>
 

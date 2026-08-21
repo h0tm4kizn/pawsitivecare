@@ -4,7 +4,7 @@ import FadeIn from "./FadeIn.jsx";
 
 export default function ServicesGrid() {
   return (
-    <section id="services" className="scroll-mt-20 bg-white py-20 md:py-36">
+    <section className="scroll-mt-20 bg-white py-20 md:py-36">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 md:px-12 lg:px-14">
         
         {/* Platform Capabilities Grid */}

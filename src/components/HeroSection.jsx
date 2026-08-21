@@ -67,17 +67,7 @@ export default function HeroSection() {
                 </a>
               </div>
 
-              {/* 6. Micro Indicators */}
-              <div className="pt-6 border-t border-neutral-100 flex flex-wrap items-center justify-start gap-5 text-xs sm:text-sm font-medium text-neutral-500">
-                <div className="flex items-center gap-2">
-                  <ShieldCheck className="h-4 w-4 text-brand-primary shrink-0" />
-                  <span>Species-Adaptive Verification</span>
-                </div>
-                <div className="flex items-center gap-2">
-                  <span className="inline-block h-2.5 w-2.5 rounded-full bg-emerald-500" />
-                  <span>PowerSync Offline Sync Ready</span>
-                </div>
-              </div>
+
             </div>
 
             {/* Desktop Column: dogs.webp displayed on desktop screens */}

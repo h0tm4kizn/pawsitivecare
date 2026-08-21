@@ -50,7 +50,7 @@ export default function ContactSection() {
   };
 
   return (
-    <section id="contact" className="scroll-mt-20 bg-white py-20 md:py-36">
+    <section className="scroll-mt-20 relative bg-white pt-20 md:pt-36 pb-64 sm:pb-72 md:pb-20 md:py-36 overflow-hidden">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 md:px-12 lg:px-14 space-y-28 sm:space-y-36">
         
         {/* Part 1: Development Team (Proponents) */}
@@ -159,7 +159,7 @@ export default function ContactSection() {
 
         {/* Part 3: Direct Inquiry Form & Contact Info */}
         <FadeIn>
-          <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-center">
+          <div id="contact" className="scroll-mt-20 grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-center">
             
             <div className="lg:col-span-5 space-y-6 text-left">
               <div className="inline-flex items-center gap-2 rounded-full border border-orange-300 bg-white px-4 py-1.5 text-xs sm:text-sm font-bold text-brand-primary shadow-xs">
@@ -200,6 +200,8 @@ export default function ContactSection() {
                   </div>
                 </div>
               </div>
+
+
             </div>
 
             <div className="lg:col-span-7">
@@ -297,6 +299,13 @@ export default function ContactSection() {
         </FadeIn>
 
       </div>
+      {/* Cat sitting at bottom-right near the footer — hidden on mobile to avoid overlapping form */}
+      <img
+        src="/assets/images/cats.webp"
+        alt="Cat sitting"
+        className="absolute bottom-0 right-0 w-96 sm:w-[32rem] object-contain object-bottom drop-shadow-xl select-none pointer-events-none"
+        draggable="false"
+      />
     </section>
   );
 }

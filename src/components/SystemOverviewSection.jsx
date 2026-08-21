@@ -56,8 +56,8 @@ export default function SystemOverviewSection() {
               {overviewData.highlights.map((item, idx) => {
                 const Icon = item.icon;
                 return (
-                  <div key={idx} className="flex items-start gap-3 rounded-xl bg-white p-3.5 border border-neutral-200 shadow-xs">
-                    <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-orange-100 text-brand-primary">
+                  <div key={idx} className="flex items-start gap-3 rounded-3xl bg-white p-4 border border-neutral-200 shadow-xs transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:border-orange-200">
+                    <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-2xl bg-white text-brand-primary border border-orange-200 shadow-xs">
                       <Icon className="h-4 w-4" />
                     </div>
                     <div>

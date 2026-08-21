@@ -9,11 +9,12 @@ export default function Footer() {
           
           {/* Brand - Left aligned */}
           <div className="space-y-3 text-left max-w-md">
-            <a href="#home" className="inline-block" aria-label="PawsitiveCare home">
+            <a href="#home" className="block" aria-label="PawsitiveCare home">
               <img
                 src="/assets/images/pawsitiveCare-logo.webp"
                 alt="PawsitiveCare Logo"
-                className="h-11 sm:h-12 w-auto object-contain brightness-0 invert mx-0"
+                style={{ marginLeft: '-24px' }}
+                className="h-16 sm:h-20 w-auto object-contain brightness-0 invert"
               />
             </a>
             <p className="text-xs sm:text-sm opacity-90 leading-relaxed">
@@ -42,8 +43,8 @@ export default function Footer() {
           <p>{footerData.copyright}</p>
           <div className="flex items-center gap-6">
             <a href="#home" className="hover:underline">Back to top</a>
-            <a href="#biometrics" className="hover:underline font-semibold">Biometrics Core</a>
-            <a href="#team" className="hover:underline font-semibold">Project Team</a>
+            <a href="#services" className="hover:underline font-semibold">Biometrics Core</a>
+            <a href="#team" className="hover:underline font-semibold">Development Team</a>
           </div>
         </div>
 

@@ -60,14 +60,14 @@ export const aboutData = {
   heading: "About PawsitiveCare",
   subheading: "Centralized Pet Management & Identity Verification",
   body: "PawsitiveCare replaces manual paper logs and spreadsheets with a single digital system for pet care facilities. The platform links pet profiles, owner information, service histories, and scheduled visits to a species-adaptive biometric module with continuous offline WA-SQLite support.",
-  aboutImage: "/assets/images/img1.webp",
+  aboutImage: "/assets/images/petspc.webp",
   biometrics: {
     heading: "Species-Adaptive Pet Identification",
     subheading: "Non-Invasive Verification for Dogs and Cats",
     architecture: "Siamese Neural Network with EfficientNetV2B0 feature extraction.",
     approach: "Compares visual feature embeddings to calculate similarity scores rather than fixed classification labels.",
     engineImage: "/assets/images/species-adaptive-pets.webp",
-    workflowImage: "/assets/images/img14.webp",
+    workflowImage: "/assets/images/scanpet.webp",
     methods: [
       {
         species: "Dogs",

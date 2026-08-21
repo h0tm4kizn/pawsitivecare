@@ -34,7 +34,7 @@ export default function FaqSection() {
             return (
               <div
                 key={idx}
-                className="overflow-hidden rounded-2xl border border-neutral-200 bg-white shadow-xs transition-all duration-200 hover:border-orange-300"
+                className="overflow-hidden rounded-3xl border border-neutral-200 bg-white shadow-xs transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:border-orange-200"
               >
                 <button
                   type="button"

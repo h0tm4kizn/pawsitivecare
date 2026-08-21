@@ -1,4 +1,4 @@
-import { Cpu, Info, Search, Activity, Scan, FileText, Sparkles, CheckCircle2, ShieldCheck } from "lucide-react";
+import { Cpu, Info, Search, ScanFace, Scan, FileText, Sparkles, CheckCircle2, ShieldCheck } from "lucide-react";
 import { aboutData, overviewData } from "../data/site.js";
 import FadeIn from "./FadeIn.jsx";
 import ScrollExpand from "./ScrollExpand.jsx";
@@ -11,19 +11,19 @@ export default function AboutSection() {
         {/* Part 1: Centralized Pet Management Overview */}
         <div className="mx-auto max-w-7xl px-4 sm:px-6 md:px-12 lg:px-14">
           <FadeIn>
-            <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-center">
+            <div className="grid grid-cols-1 gap-16 sm:gap-20 lg:grid-cols-12 lg:gap-16 lg:items-center">
               
-              {/* Image Column: img1.webp photo for Centralized Pet Management */}
-              <div className="flex lg:col-span-6 justify-center animate-fade-in-up">
+              {/* Image Column: webp photo for Centralized Pet Management */}
+              <div className="flex lg:col-span-5 justify-center animate-fade-in-up">
                 <img
                   src={aboutData.aboutImage}
                   alt="Centralized Pet Management - Pets Group"
-                  className="w-full max-w-lg lg:max-w-xl h-auto object-contain drop-shadow-2xl rounded-3xl"
+                  className="w-full sm:max-w-none lg:w-[120%] h-auto object-contain drop-shadow-2xl rounded-3xl"
                 />
               </div>
 
               {/* Text Column: Left aligned for effortless reading on mobile */}
-              <div className="lg:col-span-6 space-y-6 text-left">
+              <div className="lg:col-span-7 space-y-6 text-left">
                 <div className="space-y-3">
                   <div className="inline-flex items-center gap-2 rounded-full border border-orange-300 bg-white px-4 py-1.5 text-xs sm:text-sm font-bold text-brand-primary shadow-xs">
                     <Info className="h-4 w-4" />
@@ -61,7 +61,7 @@ export default function AboutSection() {
         </div>
 
         {/* Part 2: FULL SECTION BIOMETRIC SHOWCASE (Entire Section Width) */}
-        <div id="biometrics" className="scroll-mt-20 w-full py-10 bg-orange-50/20 border-y border-orange-100">
+        <div id="services" className="scroll-mt-20 w-full py-10 bg-orange-50/20 border-y border-orange-100">
           <FadeIn>
             <div className="space-y-10">
               
@@ -89,17 +89,24 @@ export default function AboutSection() {
                   alt="Species Adaptive Biometric Neural Network Interface"
                   title="Neural Embedding Engine"
                   scrollHint="Scroll to expand view"
-                  startWidth={75}
-                  startHeight={75}
+                  startWidth={80}
+                  startHeight={80}
                   startRadius={24}
                   endRadius={0}
-                  mediaZoom={1.2}
+                  mediaZoom={1.15}
+                  style={{ '--se-object-position': '60% center' }}
                 >
                   <div className="max-w-2xl mx-auto space-y-4 bg-neutral-900/85 backdrop-blur-md p-6 sm:p-10 rounded-3xl border border-white/20 text-white text-center shadow-2xl">
-                    <h3 className="text-2xl sm:text-3xl font-black text-white">
+                    <h3
+                      className="text-2xl sm:text-3xl font-black text-white"
+                      style={{ textShadow: '0 2px 24px rgba(0,0,0,0.55), 0 1px 4px rgba(0,0,0,0.4)' }}
+                    >
                       Siamese Neural Network & EfficientNetV2B0
                     </h3>
-                    <p className="text-xs sm:text-sm text-neutral-200 leading-relaxed">
+                    <p
+                      className="text-xs sm:text-sm text-neutral-200 leading-relaxed"
+                      style={{ textShadow: '0 1px 8px rgba(0,0,0,0.5)' }}
+                    >
                       Compares high-dimensional visual feature embeddings to calculate similarity scores rather than fixed classification labels, supporting fast non-invasive check-in.
                     </p>
                   </div>
@@ -109,7 +116,7 @@ export default function AboutSection() {
               {/* 2-Column Species Verification Highlights */}
               <div className="mx-auto max-w-7xl px-4 sm:px-6 md:px-12 lg:px-14">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 text-left">
-                  <div className="rounded-3xl border border-orange-200 bg-white p-6 shadow-sm transition-all hover:shadow-lg hover:border-brand-primary">
+                  <div className="rounded-3xl border border-neutral-200 bg-white p-6 shadow-xs transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:border-orange-200">
                     <span className="inline-block rounded-full border border-orange-300 bg-white px-3 py-1 text-[11px] font-black uppercase text-brand-primary mb-3">
                       Canine Verification
                     </span>
@@ -119,7 +126,7 @@ export default function AboutSection() {
                     </p>
                   </div>
 
-                  <div className="rounded-3xl border border-orange-200 bg-white p-6 shadow-sm transition-all hover:shadow-lg hover:border-brand-primary">
+                  <div className="rounded-3xl border border-neutral-200 bg-white p-6 shadow-xs transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:border-orange-200">
                     <span className="inline-block rounded-full border border-orange-300 bg-white px-3 py-1 text-[11px] font-black uppercase text-brand-primary mb-3">
                       Feline Verification
                     </span>
@@ -143,7 +150,7 @@ export default function AboutSection() {
               {/* Consistent Section Header */}
               <div className="mx-auto max-w-3xl text-center space-y-3">
                 <div className="inline-flex items-center gap-2 rounded-full border border-orange-300 bg-white px-4 py-1.5 text-xs sm:text-sm font-bold text-brand-primary shadow-xs">
-                  <Activity className="h-4 w-4" />
+                  <ScanFace className="h-4 w-4" />
                   <span>Identity Process</span>
                 </div>
                 <h3 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight text-neutral-900">
@@ -154,19 +161,19 @@ export default function AboutSection() {
                 </p>
               </div>
 
-              <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-                {/* img14.webp flows directly with gentle slow floating animation */}
-                <div className="lg:col-span-5 flex justify-center">
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-14 lg:gap-16 items-center">
+                {/* scanpet.webp flows directly with gentle slow floating animation */}
+                <div className="lg:col-span-6 flex justify-center">
                   <img
                     src={aboutData.biometrics.workflowImage}
                     alt="Verification Workflow Smartphone Preview"
-                    className="w-full h-auto max-h-[440px] sm:max-h-[480px] object-contain drop-shadow-2xl animate-float-slow"
+                    className="w-full h-auto object-contain drop-shadow-2xl animate-float-slow"
                   />
                 </div>
 
                 {/* Step Cards: Left aligned for comfortable mobile reading */}
-                <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-5 text-left">
-                  <div className="rounded-3xl border border-neutral-200 bg-white p-6 shadow-sm transition-all hover:border-orange-300 hover:shadow-lg">
+                <div className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-5 text-left lg:pl-4">
+                  <div className="rounded-3xl border border-neutral-200 bg-white p-6 shadow-xs transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:border-orange-200">
                     <span className="text-2xl font-black text-brand-primary block mb-2">01</span>
                     <h4 className="text-sm font-bold text-neutral-900 mb-1.5">Photo Capture</h4>
                     <p className="text-xs text-neutral-600 leading-relaxed">
@@ -174,7 +181,7 @@ export default function AboutSection() {
                     </p>
                   </div>
 
-                  <div className="rounded-3xl border border-neutral-200 bg-white p-6 shadow-sm transition-all hover:border-orange-300 hover:shadow-lg">
+                  <div className="rounded-3xl border border-neutral-200 bg-white p-6 shadow-xs transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:border-orange-200">
                     <span className="text-2xl font-black text-brand-primary block mb-2">02</span>
                     <h4 className="text-sm font-bold text-neutral-900 mb-1.5">Feature Extraction</h4>
                     <p className="text-xs text-neutral-600 leading-relaxed">
@@ -182,7 +189,7 @@ export default function AboutSection() {
                     </p>
                   </div>
 
-                  <div className="rounded-3xl border border-neutral-200 bg-white p-6 shadow-sm transition-all hover:border-orange-300 hover:shadow-lg">
+                  <div className="rounded-3xl border border-neutral-200 bg-white p-6 shadow-xs transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:border-orange-200">
                     <span className="text-2xl font-black text-brand-primary block mb-2">03</span>
                     <h4 className="text-sm font-bold text-neutral-900 mb-1.5">Similarity Score</h4>
                     <p className="text-xs text-neutral-600 leading-relaxed">
@@ -190,7 +197,7 @@ export default function AboutSection() {
                     </p>
                   </div>
 
-                  <div className="rounded-3xl border border-neutral-200 bg-white p-6 shadow-sm transition-all hover:border-orange-300 hover:shadow-lg">
+                  <div className="rounded-3xl border border-neutral-200 bg-white p-6 shadow-xs transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:border-orange-200">
                     <span className="text-2xl font-black text-brand-primary block mb-2">04</span>
                     <h4 className="text-sm font-bold text-neutral-900 mb-1.5">Profile Match</h4>
                     <p className="text-xs text-neutral-600 leading-relaxed">

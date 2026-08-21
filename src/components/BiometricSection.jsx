@@ -41,7 +41,7 @@ export default function BiometricSection() {
               {/* Methods */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
                 {biometricData.methods.map((method, i) => (
-                  <div key={i} className="rounded-2xl border border-orange-200 bg-white p-4 shadow-sm">
+                  <div key={i} className="rounded-3xl border border-neutral-200 bg-white p-5 shadow-xs transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:border-orange-200">
                     <div className="flex items-center justify-between mb-1.5">
                       <span className="text-[11px] font-black uppercase tracking-wider text-brand-primary">{method.tag}</span>
                       <span className="rounded-full bg-brand-soft px-2 py-0.5 text-[10px] font-bold text-brand-primary border border-orange-200">
@@ -55,13 +55,13 @@ export default function BiometricSection() {
               </div>
             </div>
 
-            {/* Design Image Asset: img12.webp for Species Adaptive Engine */}
+            {/* Design Image Asset: species-adaptive-pets.webp for Species Adaptive Engine */}
             <div className="lg:col-span-5 flex justify-center">
-              <div className="overflow-hidden rounded-2xl border border-orange-200 bg-white p-3 shadow-md">
+              <div className="overflow-hidden rounded-3xl border border-orange-200 bg-white shadow-md w-full">
                 <img
                   src={biometricData.engineImage}
                   alt="Species Adaptive System Interface Preview"
-                  className="h-auto max-h-[300px] w-full object-contain rounded-xl"
+                  className="w-full h-full object-cover block"
                 />
               </div>
             </div>
@@ -79,12 +79,12 @@ export default function BiometricSection() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             
             {/* Design Image Asset: img14.webp for Workflow */}
-            <div className="lg:col-span-4 flex justify-center">
-              <div className="overflow-hidden rounded-2xl border border-neutral-200 bg-orange-50/40 p-4 shadow-sm">
+            <div className="lg:col-span-5 flex justify-center">
+              <div className="overflow-hidden rounded-3xl border border-neutral-200 bg-orange-50/40 p-4 shadow-sm">
                 <img
                   src={biometricData.workflowImage}
                   alt="Verification Workflow Mobile Preview"
-                  className="h-auto max-h-[280px] w-full object-contain rounded-xl"
+                  className="h-auto w-full object-contain rounded-xl"
                 />
               </div>
             </div>
@@ -96,11 +96,11 @@ export default function BiometricSection() {
                 return (
                   <div
                     key={idx}
-                    className="relative rounded-2xl border border-neutral-200 bg-white p-5 shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md hover:border-orange-300"
+                    className="relative rounded-3xl border border-neutral-200 bg-white p-6 shadow-xs transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:border-orange-200"
                   >
                     <div className="flex items-center justify-between mb-3">
                       <span className="text-lg font-black text-brand-primary">{item.step}</span>
-                      <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-orange-50 text-brand-primary">
+                      <div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-white text-brand-primary border border-orange-200 shadow-xs">
                         <Icon className="h-4 w-4" aria-hidden="true" />
                       </div>
                     </div>

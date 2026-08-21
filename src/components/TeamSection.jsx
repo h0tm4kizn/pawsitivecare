@@ -45,7 +45,7 @@ export default function TeamSection() {
             return (
               <div
                 key={idx}
-                className="flex flex-col justify-between items-center text-center rounded-3xl border border-neutral-200 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl hover:border-orange-300"
+                className="flex flex-col justify-between items-center text-center rounded-3xl border border-neutral-200 bg-white p-6 shadow-xs transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:border-orange-200"
               >
                 {/* Top: User Avatar & Name */}
                 <div className="flex flex-col items-center w-full space-y-3">

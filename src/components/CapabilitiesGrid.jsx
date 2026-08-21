@@ -30,9 +30,9 @@ export default function CapabilitiesGrid() {
             return (
               <div
                 key={idx}
-                className={`relative flex flex-col justify-between rounded-2xl border p-6 shadow-xs transition-all duration-200 hover:shadow-md ${
+                className={`relative flex flex-col justify-between rounded-3xl border p-7 shadow-xs transition-all duration-300 hover:shadow-xl hover:-translate-y-1 ${
                   item.isConfigurable
-                    ? "border-orange-300 bg-orange-50/30"
+                    ? "border-orange-200 bg-orange-50/30 hover:border-orange-300"
                     : "border-neutral-200 bg-white hover:border-orange-200"
                 }`}
               >

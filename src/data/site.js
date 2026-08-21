@@ -66,7 +66,7 @@ export const aboutData = {
     subheading: "Non-Invasive Verification for Dogs and Cats",
     architecture: "Siamese Neural Network with EfficientNetV2B0 feature extraction.",
     approach: "Compares visual feature embeddings to calculate similarity scores rather than fixed classification labels.",
-    engineImage: "/assets/images/img12.webp",
+    engineImage: "/assets/images/species-adaptive-pets.webp",
     workflowImage: "/assets/images/img14.webp",
     methods: [
       {

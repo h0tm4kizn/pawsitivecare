@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Mail, MapPin, Send, CheckCircle2, GraduationCap, Code2, Database, Layout, User, ChevronDown, HelpCircle } from "lucide-react";
+import { Mail, MapPin, Send, CheckCircle2, GraduationCap, Code2, Database, Layout, User, ChevronDown, HelpCircle, Linkedin } from "lucide-react";
 import { footerData, teamData, faqData } from "../data/site.js";
 import FadeIn from "./FadeIn.jsx";
 
@@ -50,7 +50,7 @@ export default function ContactSection() {
   };
 
   return (
-    <section className="scroll-mt-20 relative bg-white pt-20 md:pt-36 pb-64 sm:pb-72 md:pb-20 md:py-36 overflow-hidden">
+    <section className="scroll-mt-20 relative bg-white pt-20 md:pt-32 pb-24 sm:pb-28 md:pb-32 lg:pb-36 overflow-hidden">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 md:px-12 lg:px-14 space-y-28 sm:space-y-36">
         
         {/* Part 1: Development Team (Proponents) */}
@@ -93,9 +93,24 @@ export default function ContactSection() {
                       </div>
                     </div>
 
-                    <p className="mt-6 text-xs text-neutral-600 leading-relaxed border-t border-neutral-100 pt-4 w-full text-left sm:text-center">
-                      {member.details}
-                    </p>
+                    <div className="w-full flex flex-col items-center">
+                      <p className="mt-6 text-xs text-neutral-600 leading-relaxed border-t border-neutral-100 pt-4 w-full text-left sm:text-center">
+                        {member.details}
+                      </p>
+
+                      {member.linkedin && (
+                        <a
+                          href={member.linkedin}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="mt-4 inline-flex items-center justify-center gap-2 rounded-xl bg-[#0A66C2] px-4 py-2 text-xs font-bold text-white shadow-xs transition-all duration-300 hover:bg-[#004182] hover:shadow-md opacity-100 sm:opacity-0 group-hover:opacity-100 sm:translate-y-2 group-hover:translate-y-0 cursor-pointer"
+                          aria-label={`LinkedIn Profile of ${member.name}`}
+                        >
+                          <Linkedin className="h-3.5 w-3.5 fill-current" />
+                          <span>LinkedIn Profile</span>
+                        </a>
+                      )}
+                    </div>
                   </div>
                 );
               })}
@@ -204,8 +219,8 @@ export default function ContactSection() {
 
             </div>
 
-            <div className="lg:col-span-7">
-              <div className="rounded-3xl border border-neutral-200 bg-white p-6 sm:p-10 shadow-xl space-y-6 text-left">
+            <div className="lg:col-span-7 relative z-10">
+              <div className="rounded-3xl border border-neutral-200 bg-white p-6 sm:p-10 pb-10 sm:pb-14 shadow-xl space-y-6 text-left">
                 <div className="border-b border-neutral-100 pb-4">
                   <h4 className="text-base font-black text-neutral-900">Send an Inquiry</h4>
                   <p className="text-xs text-neutral-500 mt-1">Fill out the form below to reach the PawsitiveCare team.</p>
@@ -299,11 +314,11 @@ export default function ContactSection() {
         </FadeIn>
 
       </div>
-      {/* Cat sitting at bottom-right near the footer — hidden on mobile to avoid overlapping form */}
+      {/* Cat sitting at bottom-right resting nicely on the edge of the contact form section */}
       <img
         src="/assets/images/cats.webp"
-        alt="Cat sitting"
-        className="absolute bottom-0 right-0 w-96 sm:w-[32rem] object-contain object-bottom drop-shadow-xl select-none pointer-events-none"
+        alt="Cat sitting illustration"
+        className="absolute bottom-0 right-0 sm:right-4 md:right-8 lg:right-12 w-64 sm:w-80 md:w-96 lg:w-[28rem] xl:w-[32rem] max-h-44 sm:max-h-56 md:max-h-64 object-contain object-bottom drop-shadow-xl select-none pointer-events-none z-0"
         draggable="false"
       />
     </section>

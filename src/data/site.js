@@ -182,24 +182,28 @@ export const teamData = {
       role: "Full-Stack Developer & ML Engineer",
       details: "System architecture, Siamese Neural Network, and web platform integration.",
       avatar: "/assets/images/Ren.webp",
+      linkedin: "https://www.linkedin.com/in/renielyn-blenon/",
     },
     {
       name: "Krissha Rhane R. Monte",
       role: "Frontend Developer",
       details: "UI/UX component engineering, responsive layouts, and design systems.",
       avatar: "/assets/images/Krissha.webp",
+      linkedin: "https://www.linkedin.com/in/krissha-monte-2a254a3aa/",
     },
     {
       name: "Lyeanne D. Gadiano",
       role: "Frontend Developer",
       details: "User interface styling, portal drawer navigation, and accessible design.",
       avatar: "/assets/images/Lyeanne.webp",
+      linkedin: "https://www.linkedin.com/in/lyeanne-gadiano-491354311/",
     },
     {
       name: "Daniecy G. Calica",
       role: "Database Administrator & Documentation",
       details: "Data modeling, PowerSync offline configuration, and documentation.",
       avatar: "/assets/images/Daniecy.webp",
+      linkedin: "https://www.linkedin.com/in/daniecy-calica-400a14251/",
     },
   ],
 };

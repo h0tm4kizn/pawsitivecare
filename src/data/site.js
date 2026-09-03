@@ -179,8 +179,8 @@ export const teamData = {
   members: [
     {
       name: "Renielyn B. Lenon",
-      role: "Full-Stack Developer & ML Engineer",
-      details: "System architecture, Siamese Neural Network, and web platform integration.",
+      role: "Lead Architect & ML Engineer",
+      details: "Led full-stack architecture, platform integration, and biometric ML engine development.",
       avatar: "/assets/images/Ren.webp",
       linkedin: "https://www.linkedin.com/in/renielyn-blenon/",
     },

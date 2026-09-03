@@ -2,6 +2,9 @@ import { Mail } from "lucide-react";
 import { footerData } from "../data/site.js";
 
 export default function Footer() {
+  const currentYear = new Date().getFullYear();
+  const isResourcesPage = typeof window !== "undefined" && window.location.pathname === "/resources";
+  const topHref = isResourcesPage ? "#top" : "/#home";
   return (
     <footer className="w-full bg-brand-primary text-white">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 md:px-12 lg:px-14 py-12">
@@ -9,7 +12,7 @@ export default function Footer() {
           
           {/* Brand - Left aligned */}
           <div className="space-y-3 text-left max-w-md">
-            <a href="#home" className="block" aria-label="PawsitiveCare home">
+            <a href={topHref} className="block" aria-label="PawsitiveCare home">
               <img
                 src="/assets/images/pawsitiveCare-logo.webp"
                 alt="PawsitiveCare Logo"
@@ -40,11 +43,12 @@ export default function Footer() {
 
         {/* Bottom Bar */}
         <div className="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs opacity-80 text-left">
-          <p>{footerData.copyright}</p>
-          <div className="flex items-center gap-6">
-            <a href="#home" className="hover:underline">Back to top</a>
-            <a href="#services" className="hover:underline font-semibold">Biometrics Core</a>
-            <a href="#team" className="hover:underline font-semibold">Development Team</a>
+          <p>© 2026 PawsitiveCare. All rights reserved.</p>
+          <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
+            <a href={topHref} className="hover:underline">Back to top</a>
+            <a href="/resources" className="hover:underline font-semibold">Resources</a>
+            <a href="/#services" className="hover:underline font-semibold">Biometrics Core</a>
+            <a href="/#team" className="hover:underline font-semibold">Development Team</a>
           </div>
         </div>
 
